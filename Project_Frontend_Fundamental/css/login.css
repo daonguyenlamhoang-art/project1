@@ -1,0 +1,83 @@
+/* ===== GIAO DIỆN TRANG LOGIN ===== */
+
+body { 
+    /* body = toàn bộ trang web */
+    font-family: Arial, sans-serif; /* font chữ */
+    background: #f5f5f5; /* màu nền */
+    margin: 0; /* xóa khoảng trắng mặc định */
+    display: flex; /* dùng flex để căn giữa */
+    justify-content: center; /* căn giữa ngang */
+    align-items: center; /* căn giữa dọc */
+    height: 100vh; /* full màn hình */
+}
+
+.container { 
+    /* .container = class "container" trong HTML (div chứa form) */
+    background: white; /* nền trắng */
+    padding: 30px; /* khoảng cách bên trong */
+    width: 350px; /* độ rộng */
+    border-radius: 10px; /* bo góc */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* đổ bóng */
+}
+
+h1 { 
+    /* h1 = thẻ tiêu đề Đăng Nhập */
+    text-align: center; /* căn giữa chữ */
+}
+
+p { 
+    /* p = tất cả thẻ đoạn văn */
+    font-size: 18px; /* size chữ */
+}
+
+.container > p { 
+    /* .container = khung form, > p = chỉ chọn p nằm trực tiếp bên trong */
+    margin-bottom: 25px; /* tạo khoảng cách giữa mô tả và form */
+}
+
+div { 
+    /* div = các khối chứa Email và Password */
+    margin-bottom: 15px; /* khoảng cách giữa các input */
+}
+
+div p { 
+    /* div p = thẻ p nằm trong div (Email, Password) */
+    margin: 0 0 3px 0; /* làm chữ sát input */
+}
+
+input { 
+    /* input = ô nhập liệu */
+    width: 100%; /* full chiều ngang */
+    padding: 10px; /* khoảng cách trong */
+    border: 1px solid #ccc; /* viền */
+    border-radius: 5px; /* bo góc */
+}
+
+button { 
+    /* button = nút Đăng Nhập */
+    width: 100%; /* full chiều ngang */
+    padding: 10px; /* khoảng cách */
+    background: #3d1dcc; /* màu nền */
+    color: white; /* chữ trắng */
+    border: none; /* bỏ viền */
+    border-radius: 5px; /* bo góc */
+    cursor: pointer; /* hover thành tay */
+}
+
+button:hover { 
+    /* button:hover = khi di chuột vào nút */
+    background: #1b4fbf; /* đổi màu */
+}
+
+a { 
+    /* a = link Đăng ký */
+    color: blue; /* màu chữ */
+}
+
+.kaka{
+    /* lấy <p class= "kaka"> phần chưa có tài khoản */
+    text-align: center;
+    /* căn chữ sang phải */
+    font-size: 14px;
+    /* cho cỡ chữ */
+}

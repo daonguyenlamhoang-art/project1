@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Quản lý bài test</title>
+   <link rel="stylesheet" href="/css/product-manager.css">
+</head>
+
+<body>
+   <header class="navbar">
+      <nav class="nav-links"> <a href="#">Danh mục</a> <a href="#">Bài test</a> <a
+            href="#">Đăng xuất</a> </nav>
+   </header>
+
+   <main class="container">
+      <h1 class="page-title">Quản lý bài test</h1>
+      <div class="action-bar"> <button class="btn-add">Thêm bài test</button>
+         <div class="search-filter"> <select class="filter-select">
+               <option>Sắp xếp theo</option>
+            </select>
+            <input type="text" placeholder="Tìm kiếm theo tên">
+         </div>
+      </div>
+
+      <table class="data-table">
+         <thead>
+            <tr>
+               <th>ID</th>
+               <th>Tên bài test</th>
+               <th>Danh mục</th>
+               <th>Số câu hỏi</th>
+               <th>Thời gian</th>
+               <th>Hành động</th>
+            </tr>
+         </thead>
+         <tbody>
+            <tr>
+               <td>1</td>
+               <td>History Quiz</td>
+               <td>📚 Lịch sử</td>
+               <td>15</td>
+               <td>10 min</td>
+               <td>
+                  <button class="btn-edit">Sửa</button> <button class="btn-delete">Xoá</button>
+               </td>
+            </tr>
+         </tbody>
+      </table>
+
+      <div class="pagination"> <button class="page-arrow">&lt;</button>
+         <button class="page-num active">1</button>
+         <button class="page-num">2</button>
+         <button class="page-num">3</button>
+         <button class="page-arrow">&gt;</button>
+      </div>
+
+   </main>
+
+   <footer class="footer">
+      <p>&copy; 2026 Quizz Platform - All Rights Reserved</p>
+   </footer>
+
+</body>
+
+</html>

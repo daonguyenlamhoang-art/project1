@@ -1,0 +1,100 @@
+/* reset mặc định */
+* {
+    margin: 0; /* -> xóa khoảng trắng mặc định của trình duyệt */
+    padding: 0; /* -> xóa padding mặc định */
+    box-sizing: border-box; /* -> giúp width không bị cộng thêm padding */
+}
+
+/* toàn bộ trang */
+body {
+    font-family: Arial; /* -> font chữ toàn trang */
+
+    /* -> nền ảnh + lớp phủ tối giống login */
+                
+
+    background-size: cover; /* -> ảnh phủ kín màn hình */
+    background-position: center; /* -> căn giữa ảnh */
+
+    height: 100vh; /* -> chiều cao full màn hình */
+
+    display: flex; /* -> bật flex để căn giữa */
+    justify-content: center; /* -> căn giữa theo chiều ngang */
+    align-items: center; /* -> căn giữa theo chiều dọc */
+}
+
+/* khung form đăng ký */
+.container {
+    width: 400px; /* -> độ rộng form (giống login) */
+
+    background: white; /* -> nền trắng */
+
+    padding: 30px; /* -> khoảng cách bên trong */
+
+    border-radius: 10px; /* -> bo góc */
+
+    text-align: center; /* -> căn giữa chữ bên trong */
+}
+
+/* tiêu đề */
+h1 {
+    margin-bottom: 10px; /* -> cách phần dưới */
+}
+
+/* đoạn mô tả */
+h4 {
+    font-size: 14px; /* -> chữ nhỏ hơn */
+    color: gray; /* -> màu xám */
+    margin-bottom: 20px; /* -> cách form */
+}
+
+/* form */
+form {
+    margin-top: 10px; /* -> tạo khoảng cách trên */
+}
+
+/* ô nhập */
+input {
+    width: 100%; /* -> chiếm hết chiều ngang */
+
+    padding: 10px; /* -> dễ nhìn, dễ nhập */
+
+    margin-bottom: 15px; /* -> cách ô phía dưới */
+
+    border: 1px solid #ccc; /* -> viền nhẹ */
+
+    border-radius: 5px; /* -> bo góc */
+}
+
+/* nút đăng ký */
+button {
+    width: 100%; /* -> full chiều ngang */
+
+    padding: 12px; /* -> nút to hơn */
+
+    background: #2d6cdf; /* -> màu xanh */
+
+    color: white; /* -> chữ trắng */
+
+    border: none; /* -> bỏ viền */
+
+    border-radius: 5px; /* -> bo góc */
+
+    cursor: pointer; /* -> hover thành bàn tay */
+}
+
+/* khi rê chuột vào nút */
+button:hover {
+    background: #1b4fbf; /* -> đổi màu đậm hơn */
+}
+
+/* dòng "đã có tài khoản" */
+h6 {
+    margin-top: 15px; /* -> cách nút */
+    font-size: 13px; /* -> chữ nhỏ */
+}
+
+/* link đăng nhập */
+h6 a {
+    color: blue; /* -> màu link */
+    text-decoration: none; /* -> bỏ gạch chân */
+}

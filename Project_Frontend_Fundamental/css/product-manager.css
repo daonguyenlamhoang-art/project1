@@ -1,0 +1,143 @@
+/*Chứa CSS dành cho giao diện quản lý sản phẩm */
+/* NAVBAR - THANH MÀU ĐEN */
+.navbar {
+    background-color: #212529;
+    /* Màu nền đen xám -> Giống 100% ảnh mẫu */
+    padding: 15px 50px;
+    /* Đệm nội dung -> Cách mép trái/phải 50px */
+    display: flex;
+    /* Kích hoạt Flexbox -> Cho phép dùng lệnh căn chỉnh vị trí */
+
+    justify-content: flex-end;
+    /* LỆNH QUAN TRỌNG -> Đẩy toàn bộ các mục menu dạt về sát mép bên PHẢI */
+
+    align-items: center;
+    /* Căn giữa dọc -> Chữ không bị lệch lên trên hay xuống dưới */
+}
+
+.nav-links a {
+    color: #ffffff;
+    /* Màu chữ trắng -> Nổi bật trên nền đen */
+    text-decoration: none;
+    /* Bỏ gạch chân -> Giúp menu sang trọng hơn */
+    margin-left: 25px;
+    /* Khoảng cách -> Tạo khoảng trống giữa các mục menu */
+    font-size: 14px;
+    /* Kích thước chữ -> Theo tỷ lệ ảnh mẫu */
+}
+
+.nav-links a:hover {
+    color: #ffc107;
+    /* Đổi màu vàng khi trỏ chuột -> Tạo hiệu ứng tương tác */
+}
+
+/* LAYOUT CHÍNH */
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.page-title {
+    margin-bottom: 25px;
+    font-size: 26px;
+}
+
+/* THANH HÀNH ĐỘNG (Nút thêm và Tìm kiếm) */
+.action-bar {
+    display: flex;
+    /* Dàn hàng ngang nút và ô tìm kiếm */
+    justify-content: space-between;
+    /* Đẩy nút sang trái, ô tìm kiếm sang phải */
+    margin-bottom: 20px;
+}
+
+.btn-add {
+    background-color: #007bff;
+    /* Xanh blue -> Nổi bật */
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-filter {
+    display: flex;
+    gap: 10px;
+}
+
+.filter-select,
+.search-filter input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* BẢNG DỮ LIỆU */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.data-table thead {
+    background-color: #212529;
+    color: white;
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px;
+    border: 1px solid #dee2e6;
+    text-align: left;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+/* NÚT SỬA VÀ XÓA */
+.btn-edit {
+    background-color: #ffc107;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* PHÂN TRANG & FOOTER */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 5px;
+}
+
+.page-num,
+.page-arrow {
+    padding: 8px 14px;
+    border: 1px solid #ddd;
+    background: #eee;
+    cursor: pointer;
+}
+
+.page-num.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.footer {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+}

@@ -1,0 +1,443 @@
+<!DOCTYPE html> 
+<!-- Khai báo HTML5: giúp trình duyệt hiểu đây là web chuẩn mới -->
+
+<html lang="vi"> 
+<!-- Toàn bộ trang web, lang="vi" giúp trình duyệt hiểu là tiếng Việt -->
+
+<head>
+    <!-- Phần cấu hình, không hiển thị -->
+
+    <meta charset="UTF-8">
+    <!-- Dùng để hiển thị tiếng Việt không bị lỗi -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Giúp web responsive (hiển thị đẹp trên điện thoại) -->
+
+    <title>Giao diện Quiz</title>
+    <!-- Tên hiển thị trên tab -->
+
+    <link rel="stylesheet" href="/css/dashboard.css">
+    <!-- Kết nối CSS: dùng để tạo giao diện đẹp -->
+</head>
+
+<body>
+<!-- Tất cả nội dung hiển thị -->
+
+    <header class="navbar">
+    <!-- navbar: thanh menu trên cùng -->
+    <!-- Dùng để chứa logo, search, menu -->
+
+        <div class="search-container">
+        <!-- search-container: khung chứa ô tìm kiếm -->
+        <!-- Dùng để gom input lại để dễ CSS -->
+
+            <input type="text" placeholder="Tìm kiếm bài test">
+            <!-- input: ô nhập dữ liệu -->
+            <!-- Dùng để người dùng nhập từ khóa tìm kiếm -->
+        </div>
+
+        <div class="nav-links">
+        <!-- nav-links: chứa các link menu -->
+        <!-- Dùng để hiển thị các nút như Trang chủ, Đăng xuất -->
+
+            <a href="#">Trang chủ</a>
+            <!-- thẻ a: dùng để chuyển trang -->
+
+            <a href="#">Đăng xuất</a>
+            <!-- dùng để logout (web thật sẽ có xử lý JS/backend) -->
+        </div>
+    </header>
+
+    <section class="hero">
+    <!-- hero: phần banner nổi bật đầu trang -->
+    <!-- Dùng để thu hút người dùng -->
+
+        <h1>Hãy thử 1 câu đố ngẫu nhiên 🎲</h1>
+        <!-- h1: tiêu đề chính -->
+
+        <button class="btn-play">Play</button>
+        <!-- button: nút bấm -->
+        <!-- btn-play: dùng để style nút play -->
+        <!-- Chức năng: khi click sẽ bắt đầu quiz (cần JS) -->
+    </section>
+
+    <main class="container">
+    <!-- container: khung chính -->
+    <!-- Dùng để chứa toàn bộ nội dung và căn giữa -->
+
+        <div class="section-title">
+        <!-- section-title: tiêu đề + bộ lọc -->
+        <!-- Dùng để gom tiêu đề và filter lại -->
+
+            <h2>⭐ Các câu đố nổi bật</h2>
+            <!-- h2: tiêu đề phụ -->
+
+            <div class="filters">
+            <!-- filters: khối chứa các nút lọc -->
+            <!-- Dùng để sắp xếp dữ liệu -->
+
+                <span>Sắp xếp theo:</span>
+                <!-- span: text nhỏ, không xuống dòng -->
+
+                <button class="filter-btn active">Lượt chơi tăng dần</button>
+                <!-- filter-btn: style nút lọc -->
+                <!-- active: trạng thái đang được chọn -->
+
+                <button class="filter-btn">Lượt chơi giảm dần</button>
+                <!-- Nút lọc khác -->
+            </div>
+        </div>
+
+        <div class="quiz-grid">
+        <!-- quiz-grid: vùng chứa danh sách card -->
+        <!-- Dùng để hiển thị nhiều quiz dạng lưới -->
+
+            <div class="quiz-card">
+            <!-- quiz-card: 1 card (1 bài quiz) -->
+            <!-- Dùng để hiển thị 1 item gồm ảnh + nội dung -->
+
+                <div class="card-image">
+                <!-- card-image: phần ảnh của card -->
+                <!-- Dùng để chứa hình minh họa -->
+
+                    <img src="" alt="Quiz Thumb">
+                    <!-- img: hiển thị ảnh -->
+                    <!-- src: link ảnh -->
+                    <!-- alt: mô tả khi ảnh lỗi -->
+                </div>
+
+                <div class="card-content">
+                <!-- card-content: phần nội dung -->
+                <!-- Dùng để chứa text + button -->
+
+                    <p class="category">🏠 Toán Học</p>
+                    <!-- category: loại danh mục (môn học) -->
+
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về toán</h3>
+                    <!-- title: tiêu đề của quiz -->
+
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <!-- stats: thông tin (số câu hỏi, lượt chơi) -->
+
+                    <button class="btn-start">Chơi</button>
+                    <!-- btn-start: nút bắt đầu -->
+                    <!-- Chức năng: vào màn làm quiz -->
+                </div>
+            </div>
+            
+            <div class="quiz-card">
+                <!-- card thứ 2 (giống cấu trúc trên) -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng Anh</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng anh</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 3 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Lịch sử</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về lịch sử</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 4 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng nhật</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng nhật</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 5 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng pháp</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng pháp</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 6 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+
+                    <p class="category">🏠 Code</p>
+
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về code</h3>
+
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+        </div>
+        <!-- kết thúc grid -->
+
+        <div class="pagination">
+        <!-- pagination: phân trang -->
+        <!-- Dùng khi có nhiều dữ liệu -->
+
+            <button class="page-arrow">&lt;</button>
+            <!-- nút quay lại -->
+
+            <button class="page-num active">1</button>
+            <!-- trang hiện tại -->
+
+            <button class="page-num">2</button>
+            <!-- trang khác -->
+
+            <button class="page-num">3</button>
+
+            <button class="page-arrow">&gt;</button>
+            <!-- nút sang trang -->
+        </div>
+
+    </main>
+
+</body>
+</html><!DOCTYPE html> 
+<!-- Khai báo HTML5: giúp trình duyệt hiểu đây là web chuẩn mới -->
+
+<html lang="vi"> 
+<!-- Toàn bộ trang web, lang="vi" giúp trình duyệt hiểu là tiếng Việt -->
+
+<head>
+    <!-- Phần cấu hình, không hiển thị -->
+
+    <meta charset="UTF-8">
+    <!-- Dùng để hiển thị tiếng Việt không bị lỗi -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Giúp web responsive (hiển thị đẹp trên điện thoại) -->
+
+    <title>Giao diện Quiz</title>
+    <!-- Tên hiển thị trên tab -->
+
+    <link rel="stylesheet" href="/css/category-manager.css">
+    <!-- Kết nối CSS: dùng để tạo giao diện đẹp -->
+</head>
+
+<body>
+<!-- Tất cả nội dung hiển thị -->
+
+    <header class="navbar">
+    <!-- navbar: thanh menu trên cùng -->
+    <!-- Dùng để chứa logo, search, menu -->
+
+        <div class="search-container">
+        <!-- search-container: khung chứa ô tìm kiếm -->
+        <!-- Dùng để gom input lại để dễ CSS -->
+
+            <input type="text" placeholder="Tìm kiếm bài test">
+            <!-- input: ô nhập dữ liệu -->
+            <!-- Dùng để người dùng nhập từ khóa tìm kiếm -->
+        </div>
+
+        <div class="nav-links">
+        <!-- nav-links: chứa các link menu -->
+        <!-- Dùng để hiển thị các nút như Trang chủ, Đăng xuất -->
+
+            <a href="#">Trang chủ</a>
+            <!-- thẻ a: dùng để chuyển trang -->
+
+            <a href="#">Đăng xuất</a>
+            <!-- dùng để logout (web thật sẽ có xử lý JS/backend) -->
+        </div>
+    </header>
+
+    <section class="hero">
+    <!-- hero: phần banner nổi bật đầu trang -->
+    <!-- Dùng để thu hút người dùng -->
+
+        <h1>Hãy thử 1 câu đố ngẫu nhiên 🎲</h1>
+        <!-- h1: tiêu đề chính -->
+
+        <button class="btn-play">Play</button>
+        <!-- button: nút bấm -->
+        <!-- btn-play: dùng để style nút play -->
+        <!-- Chức năng: khi click sẽ bắt đầu quiz (cần JS) -->
+    </section>
+
+    <main class="container">
+    <!-- container: khung chính -->
+    <!-- Dùng để chứa toàn bộ nội dung và căn giữa -->
+
+        <div class="section-title">
+        <!-- section-title: tiêu đề + bộ lọc -->
+        <!-- Dùng để gom tiêu đề và filter lại -->
+
+            <h2>⭐ Các câu đố nổi bật</h2>
+            <!-- h2: tiêu đề phụ -->
+
+            <div class="filters">
+            <!-- filters: khối chứa các nút lọc -->
+            <!-- Dùng để sắp xếp dữ liệu -->
+
+                <span>Sắp xếp theo:</span>
+                <!-- span: text nhỏ, không xuống dòng -->
+
+                <button class="filter-btn active">Lượt chơi tăng dần</button>
+                <!-- filter-btn: style nút lọc -->
+                <!-- active: trạng thái đang được chọn -->
+
+                <button class="filter-btn">Lượt chơi giảm dần</button>
+                <!-- Nút lọc khác -->
+            </div>
+        </div>
+
+        <div class="quiz-grid">
+        <!-- quiz-grid: vùng chứa danh sách card -->
+        <!-- Dùng để hiển thị nhiều quiz dạng lưới -->
+
+            <div class="quiz-card">
+            <!-- quiz-card: 1 card (1 bài quiz) -->
+            <!-- Dùng để hiển thị 1 item gồm ảnh + nội dung -->
+
+                <div class="card-image">
+                <!-- card-image: phần ảnh của card -->
+                <!-- Dùng để chứa hình minh họa -->
+
+                    <img src="" alt="Quiz Thumb">
+                    <!-- img: hiển thị ảnh -->
+                    <!-- src: link ảnh -->
+                    <!-- alt: mô tả khi ảnh lỗi -->
+                </div>
+
+                <div class="card-content">
+                <!-- card-content: phần nội dung -->
+                <!-- Dùng để chứa text + button -->
+
+                    <p class="category">🏠 Toán Học</p>
+                    <!-- category: loại danh mục (môn học) -->
+
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về toán</h3>
+                    <!-- title: tiêu đề của quiz -->
+
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <!-- stats: thông tin (số câu hỏi, lượt chơi) -->
+
+                    <button class="btn-start">Chơi</button>
+                    <!-- btn-start: nút bắt đầu -->
+                    <!-- Chức năng: vào màn làm quiz -->
+                </div>
+            </div>
+            
+            <div class="quiz-card">
+                <!-- card thứ 2 (giống cấu trúc trên) -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng Anh</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng anh</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 3 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Lịch sử</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về lịch sử</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 4 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng nhật</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng nhật</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 5 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+                    <p class="category">🏠 Tiếng pháp</p>
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về tiếng pháp</h3>
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+            <div class="quiz-card">
+                <!-- card thứ 6 -->
+
+                <div class="card-image"><img src="" alt="Quiz Thumb"></div>
+
+                <div class="card-content">
+
+                    <p class="category">🏠 Code</p>
+
+                    <h3 class="title">Thách thức sự hiểu biết của bạn về code</h3>
+
+                    <p class="stats">15 câu hỏi - 2 lượt chơi</p>
+
+                    <button class="btn-start">Chơi</button>
+                </div>
+            </div>
+
+        </div>
+        <!-- kết thúc grid -->
+
+        <div class="pagination">
+        <!-- pagination: phân trang -->
+        <!-- Dùng khi có nhiều dữ liệu -->
+
+            <button class="page-arrow">&lt;</button>
+            <!-- nút quay lại -->
+
+            <button class="page-num active">1</button>
+            <!-- trang hiện tại -->
+
+            <button class="page-num">2</button>
+            <!-- trang khác -->
+
+            <button class="page-num">3</button>
+
+            <button class="page-arrow">&gt;</button>
+            <!-- nút sang trang -->
+        </div>
+
+    </main>
+
+</body>
+</html>

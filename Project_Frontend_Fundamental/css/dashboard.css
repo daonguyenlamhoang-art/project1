@@ -1,0 +1,195 @@
+/*Chứa CSS dành riêng cho trang Dashboard */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1a1a1a;
+    padding: 10px 50px;
+    display: flex;
+    justify-content: center; /* Đẩy nội dung ra giữa vì đã bỏ logo */
+    align-items: center;
+    position: relative;
+}
+
+.search-container input {
+    width: 400px;
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: none;
+    outline: none;
+}
+
+.nav-links {
+    position: absolute;
+    right: 50px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #4c40af;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.btn-play {
+    background-color: #ffc107;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Content Container */
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.filters {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.filter-btn {
+    padding: 5px 15px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-btn.active {
+    background-color: #e9d18e;
+    border-color: #bfa65a;
+}
+
+/* Quiz Grid */
+.quiz-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.quiz-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.card-image {
+    width: 40%;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    width: 60%;
+    padding: 15px;
+    position: relative;
+    text-align: center;
+}
+
+.category {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.stats {
+    font-size: 13px;
+    color: #777;
+}
+
+.btn-start {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    background-color: #ffc107;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 40px;
+}
+
+.page-num, .page-arrow {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 3px;
+}
+
+.page-num.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .quiz-grid {
+        grid-template-columns: 1fr;
+    }
+}

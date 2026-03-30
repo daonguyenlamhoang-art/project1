@@ -1,0 +1,141 @@
+/* Thiết lập chung */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* Navbar - Thanh màu đen phía trên */
+.navbar {
+    background-color: #212529;
+    /* Màu nền đen xám -> Giống trong ảnh */
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* Container - Nội dung chính */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.page-title {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Nút thêm mới - Màu xanh Blue */
+.btn-add {
+    background-color: #007bff;
+    /* Màu xanh nước biển -> Màu chuẩn Bootstrap */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* Bảng dữ liệu */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    /* Bỏ khoảng cách giữa các viền ô */
+    background: white;
+    border: 1px solid #dee2e6;
+}
+
+.data-table thead {
+    background-color: #212529;
+    color: white;
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px 15px;
+    border: 1px solid #dee2e6;
+    text-align: left;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Hàng chẵn có nền xám nhạt */
+
+/* Nút Sửa (Vàng) và Xóa (Đỏ) */
+.btn-edit {
+    background-color: #ffc107;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.btn-delete {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Phân trang */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 5px;
+}
+
+.page-num,
+.page-arrow {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.page-num.active {
+    background-color: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #777;
+    font-size: 14px;
+}
